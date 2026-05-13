@@ -1,0 +1,26 @@
+# fastapi
+# uvicorn
+# langchain
+# langgraph
+# langchain-community
+# langchain-groq
+# faiss-cpu
+# pymongo
+# sentence-transformers
+# python-dotenv
+
+
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-community
+langchain-core
+langchain-groq
+faiss-cpu
+pymongo
+sentence-transformers
+python-dotenv
+pydantic
+transformers
+torch
